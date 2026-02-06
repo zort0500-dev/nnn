@@ -1,0 +1,7 @@
+{
+  "name": "PhysiMath AI - Teacher Assistant",
+  "description": "An intelligent platform for Physics and Math teachers to solve problems via camera and generate MCQ tests from curriculum content using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
